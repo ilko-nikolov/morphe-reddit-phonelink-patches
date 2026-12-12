@@ -4,7 +4,10 @@
 
 Допълнителен [Morphe](https://morphe.software) пакет с пачове (`.mpp`) за Reddit (`com.reddit.frontpage`), който оправя флаговете на Android нотификациите, така че Microsoft Link to Windows да ги препраща надеждно към Windows 11 Phone Link.
 
-Работи в комбинация с официалните Morphe Patches (например `2.5.0+`) през Expert Mode в Morphe Manager и се допълва с [win11-phonelink-open-in-browser](https://github.com/ilko-nikolov/win11-phonelink-open-in-browser), за да отваря клика върху нотификацията директно в Microsoft Edge.
+Работи в комбинация с официалните Morphe Patches (например `2.5.0+`) през Expert Mode в Morphe Manager и се допълва с [win11-phonelink-open-in-browser](https://github.com/ilko-nikolov/win11-phonelink-open-in-browser), за да отваря клика върху нотификацията директно в браузъра по подразбиране на Windows.
+
+> [!NOTE]
+> Код, написан от ИИ: този проект (reverse engineering, Kotlin пачовете, GitHub Actions автоматизациите и документацията) е написан от изкуствен интелект, разработен и доработен с Gemini 4 Neon (Extra High), под човешко насочване и проверен на реален Android телефон и Windows 11 компютър.
 
 ## Защо Reddit нотификациите не излизат в Phone Link
 

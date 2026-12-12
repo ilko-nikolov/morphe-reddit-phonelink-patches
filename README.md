@@ -4,7 +4,10 @@
 
 Custom [Morphe](https://morphe.software) patch bundle (`.mpp`) for Reddit (`com.reddit.frontpage`) that fixes Android notification flags so Microsoft Link to Windows forwards Reddit alerts to Windows 11 Phone Link.
 
-Works alongside official Morphe Patches (such as `2.5.0+`) in Morphe Manager Expert Mode, and pairs directly with [win11-phonelink-open-in-browser](https://github.com/ilko-nikolov/win11-phonelink-open-in-browser) to open Reddit notification clicks in Microsoft Edge.
+Works alongside official Morphe Patches (such as `2.5.0+`) in Morphe Manager Expert Mode, and pairs directly with [win11-phonelink-open-in-browser](https://github.com/ilko-nikolov/win11-phonelink-open-in-browser) to open Reddit notification clicks in your default Windows browser.
+
+> [!NOTE]
+> AI-written codebase: this project (reverse engineering, Kotlin patch code, GitHub Actions workflows, and documentation) was written by AI, built and refined with Gemini 4 Neon (Extra High), under human direction and verified on a live Android and Windows 11 setup.
 
 ## Why Reddit notifications fail in Phone Link
 
